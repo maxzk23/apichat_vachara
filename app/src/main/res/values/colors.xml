@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Luxurious Palette Refined -->
+    <color name="colorPrimary">#1A1A2E</color> <!-- Midnight Blue -->
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorBackground">#F5F5F7</color> <!-- Off-white -->
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorAccent">#004D40</color> <!-- Dark Teal -->
+    <color name="colorTextPrimary">#1A1A2E</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorInputStroke">#E0E0E0</color>
+
+    <!-- Vibrant Additions -->
+    <color name="colorMoney">#00C853</color> <!-- Vibrant Green -->
+    <color name="colorWarning">#FF6D00</color> <!-- Vibrant Orange -->
+    <color name="colorHeaderStart">#4A00E0</color> <!-- Purple -->
+    <color name="colorHeaderEnd">#8E2DE2</color> <!-- Violet -->
+</resources>
